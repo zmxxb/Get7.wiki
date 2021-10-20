@@ -16,7 +16,7 @@ According to research data, white noise can stabilize people's mood and relax pe
 
 
 
-Final Prototype
+Final Prototype:
 When we made the initial prototype, we planned that our users and testers should be patients with mental diseases, but during the interview, we found that we could not interview real patients with mental diseases. The people we interviewed were people with mild anxiety disorder. And according to our research data and interview results, many people feel that online consultation is not very reliable, and patients with real mental diseases prefer to go to offline mental hospitals. So we decided to change our design concept from an online consultation platform to a white noise based game to relieve people's pressure and relax. It is also because we find that the traditional white noise software is a little boring, and we make it into a game, which not only increases the interest, but also attracts a large number of users.
 
 
