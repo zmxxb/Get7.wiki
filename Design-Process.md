@@ -1,1 +1,1 @@
-Design Process
+For the prototype started by our group, our design idea is to help users who have mental illness by making a mobile phone software. First of all, our mobile phone software includes four parts: online consultation, communication platform, drifting bottle and Sleep assist platform
