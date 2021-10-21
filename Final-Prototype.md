@@ -16,8 +16,6 @@ Click the quill-pen icon and write something ready to be placed. Enter the bottl
 ![](https://github.com/zmxxb/Get7/blob/ed16a86987d9039ff71d1f98ced7f11ffcfd5d50/Old%20prototype/Final%20portotype/reply.png)
 ### Throw bottle
 ![](https://github.com/zmxxb/Get7/blob/ed16a86987d9039ff71d1f98ced7f11ffcfd5d50/Old%20prototype/Final%20portotype/throw.png)
-### Send bottle
-![](https://github.com/zmxxb/Get7/blob/0374e7485355122f69b1054f1aba02e0b2029ae5/Old%20prototype/Final%20portotype/sending.png)
 
 ## White noise
 
