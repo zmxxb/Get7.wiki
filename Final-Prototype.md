@@ -3,13 +3,14 @@
 After we completed the user evaluation and user test, I found that our online consultation function did not work as expected. Because in reality, mental patients need a series of long-term treatments with offline drugs. Therefore, we changed the design concept into an online consulting platform into a game based on white noise and drifting bottles to relieve people's stress and relaxation. Moreover, we found that users are more eager for encouragement and feedback from strangers. In addition, our prototype lacks the fun of interacting with users. We made it into a game, which not only increased interest, but also attracted a large number of users. We spent a lot of energy and time on research, interviews and evaluations to create high-fidelity prototypes and achieved perfect results for our users. The final prototype is displayed and displayed in the exhibition.
 
 # Interaction
+
+## Drifting bottle
 When it comes to the main page, it will automatically display welcome music.
 The music bar at the bottom allows users to control the tracks they are listening to.
 The dark port in front of us is where we can throw the drift bottle into the sea. But please don't do this, in reality.
 Click the bottle icon and the camera moves steadily to this port.
 Click the quill-pen icon and write something ready to be placed. Enter the bottle, and then click the throwing icon, it means that the drifting bottle has been thrown, and the user will get a reply
 
-## Drifting bottle
 ### Write bottle
 ![](https://github.com/zmxxb/Get7/blob/164e4c1d5e6595d4e910b2910f7e37ad3dbe964a/Old%20prototype/Final%20portotype/bottle.png)
 ### Reply
