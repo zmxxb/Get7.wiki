@@ -20,7 +20,7 @@ The main finding is that out of the 4 people interviewed, 3 of them said that th
 We first invited six users to test the user task. We let them try our products carefully and completely to collect the evaluation of the use of the products, including whether the functions meet expectations, user experience, and personalized settings for users.
 We also interviewed these six users. We asked them about their understanding and knowledge of the product to get their feedback.
 
-### Result：
+### Result
 Question 1: The online consultation process does not meet user expectations, it is unreasonable to enter chat from comment, and return to the doctor selection interface after making an appointment
 
 Solution 1: After the appointment, enter the appointment doctor profile page, and there are more reboking and start chat buttons on the page, you can enter the consultation from this page (this part of the modification has been made)
