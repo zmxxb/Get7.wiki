@@ -11,7 +11,3 @@ Due to the competitive work environment in some developing countries young peopl
 Providing young adult a platform to let them post their mood anonymously. Let audience hear white noise to release their bad emotions.
 
 # Design process
-(1)Confirm the domain and the conceptual solution
-(2)Low-fid Prototype
-(3)Mid-fid Prototype
-(4)High-fid Prototype
