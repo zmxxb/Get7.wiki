@@ -3,7 +3,7 @@
 Our initial idea was to build a simple online psychological consultation system.
 ## Mid-fidelity prototype
 
-After Low-fidelity, we decide our design idea is change to help users who have mental illness by making a mobile phone software(add more function). First of all, our mobile phone software add three more functions: online consultation, white noise, drifting bottle and Sleep assist platform. All functions of the application can only be used after users register and log in.
+After Low-fidelity, we decide our design idea is change to help users who have mental illness by making a mobile phone software(add more function). First of all, our mobile phone software add three more functions: White Noise, Drifting Bottle and Sleep assist platform. All functions of the application can only be used after users register and log in.
 
 Online consultation:
 In the online consultation platform, users first need to select the online psychologist they like, as shown in the figure below. Users can view various information of doctors, such as the fields in which doctors are good at. Then they can make an appointment to communicate with the doctor. During the reserved time, users can communicate through text, voice or video phone. It depends on how users like to communicate. After the consultation, the user can evaluate and score the doctor for reference by other users.
