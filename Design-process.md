@@ -1,6 +1,6 @@
 
 ## Low-fidelity prototype
-Our initial idea was to build a simple online psychological consultation system. 
+Our initial idea was to build a simple Online Mental Consultation system. 
 
 Mental health has become a public issue globally during this decade. Globally there are many people struggling with mental issues, e.g., anxiety, pressure or mental illness. It is noticeable, mental illness normally comes with physiological symptoms, such as fever, gastroesophageal reflux disease, muscle shaking movements, pain in the head, etc, which leads to a negative impact on people's quality of life. 
 
