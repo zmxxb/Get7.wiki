@@ -10,8 +10,14 @@ The music bar at the bottom allows users to control the tracks they are listenin
 The dark port in front of us is where we can throw the drift bottle into the sea. But please don't do this, in reality.
 Click the bottle icon and the camera moves steadily to this port.
 Click the quill-pen icon and write something ready to be placed. Enter the bottle, and then click the throwing icon, it means that the drifting bottle has been thrown, and the user will get a reply
+### Write bottle
 ![](https://github.com/zmxxb/Get7/blob/164e4c1d5e6595d4e910b2910f7e37ad3dbe964a/Old%20prototype/Final%20portotype/bottle.png)
-
+### Reply
+![](https://github.com/zmxxb/Get7/blob/ed16a86987d9039ff71d1f98ced7f11ffcfd5d50/Old%20prototype/Final%20portotype/reply.png)
+### Throw bottle
+![](https://github.com/zmxxb/Get7/blob/ed16a86987d9039ff71d1f98ced7f11ffcfd5d50/Old%20prototype/Final%20portotype/throw.png)
+### Send bottle
+![](https://github.com/zmxxb/Get7/blob/0374e7485355122f69b1054f1aba02e0b2029ae5/Old%20prototype/Final%20portotype/sending.png)
 
 ## White noise
 
