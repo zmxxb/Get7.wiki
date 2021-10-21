@@ -7,8 +7,8 @@ In the online consultation platform, users first need to select the online psych
 
 <img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/GW1.PNG" alt="original" width="55%">
 <img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/GW2.PNG" alt="original" width="55%">
-<img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/GW3.PNG" alt="original" width="40%">
-<img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/GW3.5.PNG" alt="original" width="40%">
+<img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/GW3.PNG" alt="original" width="37%">
+<img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/GW3.5.PNG" alt="original" width="37%">
 <img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/GW%204.PNG" alt="original" width="40%">
 <img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/GW4.1.PNG" alt="original" width="17%">
 
@@ -27,7 +27,7 @@ White noise:
 According to research data, white noise can stabilize people's mood and relax people's mood. So as a platform to help patients with mental diseases. We not only use white noise in sleep assistance to help patients improve their sleep quality. We also created a white noise platform to let patients use white noise in different situations, such as learning, bathing and getting up.
 ![](https://github.com/zmxxb/Get7/blob/main/%E7%99%BD%E5%99%AA%E9%9F%B31.PNG)
 
-<img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/bzy2.PNG" alt="original" width="35%">
+<img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/bzy2.PNG" alt="original" width="37%">
 
 
 ## Final Prototype:
