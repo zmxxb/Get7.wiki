@@ -1,5 +1,5 @@
 ### Liyin Qin
-Participated in the production of the initial,middle and final prototype and provided design concept and ideas. Find material for the final prototype. Liyin also participate in the record of kickstarter video and presentation. 
+Participated in the production of the initial,middle and final prototype and provided design concept and ideas. Find material for the final prototype. Also participate in the record of kickstarter video and presentation. 
 
 ### Yu Dou
 Participated in the all prototype design. And participated in the production of low fidelity and medium fidelity prototypes. Responsible for the production of posters. Also find material for the final prototype
@@ -14,7 +14,7 @@ Participated in the production of the initial prototype and provided design conc
 Participated in the production of the initial prototype and provided design concept and ideas. Made the final prototype.
 
 ### Haozhong Li
-Contribute to the conceptual design of the first, second and final prototype iterations, proposing significant conceptual changes within each iteration. Adding Wiki documents present the outline of the process of design assets. Haozhong also contributed to the user testing activities.
+Contribute to the conceptual design of the first, second and final prototype iterations, proposing significant conceptual changes within each iteration. Adding Wiki documents present the outline of the process of design assets. Also contributed to the user testing activities.
 
 ### Weiyou Chen
-Participated in the prototype design of low fidelity, medium fidelity and high fidelity. And participated in the production of low fidelity and medium fidelity prototypes. Responsible for the preparation of Wiki pages.
+Participated in the prototype design of low fidelity, medium fidelity and high fidelity. And participated in the production of low fidelity and medium fidelity prototypes. Responsible for the preparation of Wiki pages,as well as done the user testing.
