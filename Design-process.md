@@ -26,6 +26,6 @@ In the newly designed game, the two main functions of the original prototype, wh
 
 The ultimate goal of an interface style is to make the user feel relaxed. At first we choose to use A flat photos function to act as bottles sea background image, at the same time, we also considered the bias real stereo the environmental effect of the water, then through the A/B testing, found the user interface for this two kinds of forms will be more like the latter, because the users think the latter is more the atmosphere of quiet feeling, more let people easy to relax. In addition, to match the vibe, the UI icon has been moved from the bottom to the right, and joyaport opens in landscape mode when the user opens it on the phone.
 
-![image](https://github.com/xxx/xxx/blob/master/xxx/xxx.png)
+![image](https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/Anonymous%20Bottle.png)
 
 
