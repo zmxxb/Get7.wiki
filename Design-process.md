@@ -1,10 +1,10 @@
 
 ## Low-fidelity prototype
 Our initial idea was to build a simple online psychological consultation system.
-<img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/dbz1.PNG" alt="original" width="62%">
-<img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/dbz2.PNG" alt="original" width="48%">
-<img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/dbz3.PNG" alt="original" width="35%">
-<img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/dbz4.PNG" alt="original" width="20%">
+<img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/dbz1.PNG" alt="original" width="64%">
+<img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/dbz2.PNG" alt="original" width="46%">
+<img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/dbz3.PNG" alt="original" width="28%">
+<img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/dbz4.PNG" alt="original" width="17%">
 ## Mid-fidelity prototype
 
 After Low-fidelity, we decide our design idea is change to help users who have mental illness by making a mobile phone software(add more function). First of all, our mobile phone software add three more functions: White Noise, Drifting Bottle and Sleep assist platform. All functions of the application can only be used after users register and log in.
