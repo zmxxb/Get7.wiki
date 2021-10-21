@@ -19,6 +19,7 @@ The drifting bottle function is mainly to provide users with a noisy space. When
 
 Sleep assist platform:
 In this interface, users need to set a sleep time first, and then they can choose the type of white noise they like, such as light music, forest sound, flame sound, etc. These white noises can be switched by the user at will. To help users improve sleep quality.
+![](https://github.com/zmxxb/Get7/blob/main/%E7%9D%A1%E7%9C%A01.PNG)
 
 White noise:
 According to research data, white noise can stabilize people's mood and relax people's mood. So as a platform to help patients with mental diseases. We not only use white noise in sleep assistance to help patients improve their sleep quality. We also created a white noise platform to let patients use white noise in different situations, such as learning, bathing and getting up.
