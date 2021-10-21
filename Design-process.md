@@ -3,6 +3,7 @@
 Our initial idea was to build a simple online psychological consultation system. 
 
 Mental health has become a public issue globally during this decade. Globally there are many people struggling with mental issues, e.g., anxiety, pressure or mental illness. It is noticeable, mental illness normally comes with physiological symptoms, such as fever, gastroesophageal reflux disease, muscle shaking movements, pain in the head, etc, which leads to a negative impact on people's quality of life. 
+
 Initially, our project plans to provide an application - JoyPort, for people to access remote mental therapy, especially for those young people who are in quarantine during the current pandemic period. Secondly, Joyport provides a channel for people having mental problems to have online consultations with psychiatrists and offers a platform for them to share experiences of fighting against pressure and anxiety.
 
 <img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/dbz1.PNG" alt="original" width="66%">
