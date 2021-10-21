@@ -1,6 +1,8 @@
 
 ## Low-fidelity prototype
-Our initial idea was to build a simple online psychological consultation system.
+Our initial idea was to build a simple online psychological consultation system. Mental health has become a public issue globally during this decade. Globally there are many people struggling with mental issues, e.g., anxiety, pressure or mental illness. It is noticeable, mental illness normally comes with physiological symptoms, such as fever, gastroesophageal reflux disease, muscle shaking movements, pain in the head, etc, which leads to a negative impact on people's quality of life[1]. Hence, our project plans to design an application - Online Mental Consultation (OMC), for people to access remote mental therapy, especially for those young people who are in quarantine during the current pandemic period. 
+Secondly, OMC provides a channel for people having mental problems to have online consultations with psychiatrists and offers a platform for them to share experiences of fighting against pressure and anxiety.
+
 <img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/dbz1.PNG" alt="original" width="66%">
 <img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/dbz2.PNG" alt="original" width="46%">
 <img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/dbz3.PNG" alt="original" width="30%">
