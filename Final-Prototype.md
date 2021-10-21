@@ -4,7 +4,7 @@ After we completed the user evaluation and user test, I found that our online co
 
 # Interaction
 
-## drifting bottle
+## Drifting bottle
 When it comes to the main page, it will automatically display welcome music.
 The music bar at the bottom allows users to control the tracks they are listening to.
 The dark port in front of us is where we can throw the drift bottle into the sea. But please don't do this, in reality.
