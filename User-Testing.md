@@ -42,5 +42,7 @@ The main purpose of the third test is to test the software's completion and whet
 ### Result
 Test result is that users satisfied with the basic functions, the use of white noise and drift bottle function can let the user feel relaxed, but the interaction of the software and the UI still exist some problems, such as the UI icon below without words, so I don't know what is the specific function of the icon, and people find icon is too dark, need to be more brighter.
 
+<u>Based on user feedback, the team solved the user's complaint that the UI did not explain the text and color before the final presentation.</u>
+
 <img src="https://github.com/zmxxb/Get7/blob/main/User%20test/thirdresult.png" alt="original" width="60%">
 <img src="https://github.com/zmxxb/Get7/blob/main/User%20test/thirdresult2.png" alt="original" width="60%">
