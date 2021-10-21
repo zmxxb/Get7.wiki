@@ -1,5 +1,6 @@
 ### Liyin Qin
 Participated in the production of the initial prototype and provided design concept and ideas. Find material for the final prototype
+Liyin also participate in the record of kickstarter video and presentation. 
 
 ### Yu Dou
 Participated in the production of the initial prototype and provided design concept and ideas. Find material for the final prototype
