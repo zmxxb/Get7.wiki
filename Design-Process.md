@@ -22,7 +22,7 @@ When we made the initial prototype, we planned that our users and testers should
 
 In the newly designed game, the two main functions of the original prototype, white noise player and drifting bottle, are mainly retained, and the functions have not been changed. However, it has been greatly improved in visualization. The interface of small games is mainly 3D scenes, which can give people a sense of calm. I think it can greatly increase the user experience. In addition, we added a built-in character similar to AI in the upper left corner of the game. When users click it, it can say something warm and positive.
 
-## Design style
+## Style Design
 
 
 
