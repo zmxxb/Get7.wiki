@@ -8,7 +8,7 @@ Participated in the all prototype design. And participated in the production of 
 Participated in the production of the initial prototype and provided design concept and ideas. Find material for the final prototype.Adding Wiki documents present the outline of the process of design assets.
 
 ### ShengZe Yu
-Participated in the production of the initial prototype and provided design concept and ideas. Find material for the final prototype
+Participated in the all prototype design. Making the introduction of kickstarter video. Participated in user testing and summerized the user feedback. Find material for the final prototype.
 
 ### Xiao Liang
 Participated in the production of the initial prototype and provided design concept and ideas. Made the final prototype.
