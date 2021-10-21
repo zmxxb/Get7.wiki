@@ -10,8 +10,12 @@ In the online consultation platform, users first need to select the online psych
 ![](https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/%E9%A1%BE%E9%97%AE3.5.PNG)
 ![](https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/%E9%A1%BE%E9%97%AE4.1.PNG)
 ![](https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/%E9%A1%BE%E9%97%AE4.PNG)
+<img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/GW1.PNG" alt="original" width="40%">
+<img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/GW2.PNG" alt="original" width="40%">
+<img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/GW3.PNG" alt="original" width="40%">
 <img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/GW3.5.PNG" alt="original" width="40%">
-
+<img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/GW4.PNG" alt="original" width="40%">
+<img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/GW4.1.PNG" alt="original" width="40%">
 
 Drifting bottle:
 The drifting bottle function is mainly to provide users with a noisy space. When users enter the drifting bottle interface, they will first see many drifting bottles thrown out by other users. Users can view, give a comment and give a like to these drifting bottles. If some drifting bottles contain negative or violent words, users can report them. Then these drifting bottles will be deleted by the system There is a 'Write' button at the bottom of the interface, which allows users to enter the interface of writing drifting bottles. Users can write down some words they want to say and put them into the drifting bottle, such as some encouraging words and positive words. For other users to view. User can also view other users' comments on your drifting bottle
