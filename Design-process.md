@@ -4,14 +4,9 @@ For the prototype started by our group, our design idea is to help users who hav
 
 Online consultation:
 In the online consultation platform, users first need to select the online psychologist they like, as shown in the figure below. Users can view various information of doctors, such as the fields in which doctors are good at. Then they can make an appointment to communicate with the doctor. During the reserved time, users can communicate through text, voice or video phone. It depends on how users like to communicate. After the consultation, the user can evaluate and score the doctor for reference by other users.
-![](https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/%E9%A1%BE%E9%97%AE1.PNG)
-![](https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/%E9%A1%BE%E9%97%AE2.PNG)
-![](https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/%E9%A1%BE%E9%97%AE3.PNG)
-![](https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/%E9%A1%BE%E9%97%AE3.5.PNG)
-![](https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/%E9%A1%BE%E9%97%AE4.1.PNG)
-![](https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/%E9%A1%BE%E9%97%AE4.PNG)
-<img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/GW1.PNG" alt="original" width="40%">
-<img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/GW2.PNG" alt="original" width="40%">
+
+<img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/GW1.PNG" alt="original" width="60%">
+<img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/GW2.PNG" alt="original" width="60%">
 <img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/GW3.PNG" alt="original" width="40%">
 <img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/GW3.5.PNG" alt="original" width="40%">
 <img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/GW4.PNG" alt="original" width="40%">
