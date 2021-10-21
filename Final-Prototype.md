@@ -21,6 +21,7 @@ White noise function, when the user feels depressed or anxious, the user can cli
 ## Built-in role
 
 We added a built-in character similar to AI in the upper left corner of the game. When the user clicks on it, it can say something warm and positive.
+
 ![](https://github.com/zmxxb/Get7/blob/ed16a86987d9039ff71d1f98ced7f11ffcfd5d50/15511634823231_.pic_hd.jpg)
 ![](https://github.com/zmxxb/Get7/blob/ed16a86987d9039ff71d1f98ced7f11ffcfd5d50/15501634823205_.pic_hd.jpg)
 ![](https://github.com/zmxxb/Get7/blob/ed16a86987d9039ff71d1f98ced7f11ffcfd5d50/15521634823253_.pic_hd.jpg)
