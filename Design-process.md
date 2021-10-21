@@ -51,7 +51,12 @@ When we made the initial prototype, we planned that our users and testers should
 
 In the newly designed game, the two main functions of the original prototype, white noise player and drifting bottle, are mainly retained, and the functions have not been changed. However, it has been greatly improved in visualization. The interface of small games is mainly 3D scenes, which can give people a sense of calm. I think it can greatly increase the user experience. In addition, we added a built-in character similar to AI in the upper left corner of the game. When users click it, it can say something warm and positive.
 
-<img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Final%20portotype/bottle.png" alt="original" width="20%">
+<img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Final%20portotype/bottle.png" alt="original" width="40%">
+<img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Final%20portotype/reply.png" alt="original" width="40%">
+<img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Final%20portotype/throw.png" alt="original" width="40%">
+<img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Final%20portotype/bottle.png" alt="original" width="40%">
+<img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Final%20portotype/bottle.png" alt="original" width="40%">
+
 ## Style Design
 
 The ultimate goal of an interface style is to make the user feel relaxed. At first we choose to use A flat photos function to act as bottles sea background image, at the same time, we also considered the bias real stereo the environmental effect of the water, then through the A/B testing, found the user interface for this two kinds of forms will be more like the latter, because the users think the latter is more the atmosphere of quiet feeling, more let people easy to relax. In addition, to match the vibe, the UI icon has been moved from the bottom to the right, and joyaport opens in landscape mode when the user opens it on the phone.
