@@ -1,4 +1,3 @@
-***
 ## Initial prototype
 
 For the prototype started by our group, our design idea is to help users who have mental illness by making a mobile phone software. First of all, our mobile phone software includes four parts: online consultation, white noise, drifting bottle and Sleep assist platform. All functions of the application can only be used after users register and log in.
