@@ -32,3 +32,12 @@ Solution 2: Add a back button to allow back (this part of the modification has b
 Question 3: The report button on the Drifting Bottle page does not meet Don Norman's seven basic design guidelines-Mapping: The icon style design is different from most users' cognitive modes, resulting in users not being able to understand the meaning of the button; and the physical placement of the button does not conform to the user Operating habits
 
 Solution 3: Modify the icon and its physical placement
+
+
+## Third User Testing
+
+### Background
+The main purpose of the third test is to test the software's completion and whether the UI and interaction are normal. The method adopted is that users fill in a questionnaire after experiencing the application to survey their views on game functions, interaction and UI.
+
+### Result
+Test result is that users satisfied with the basic functions, the use of white noise and drift bottle function can let the user feel relaxed, but the interaction of the software and the UI still exist some problems, such as the UI icon below without words, so I don't know what is the specific function of the icon, and people find icon is too dark, need to be more brighter.
