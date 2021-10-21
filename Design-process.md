@@ -7,7 +7,7 @@ In the online consultation platform, users first need to select the online psych
 
 <img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/GW1.PNG" alt="original" width="55%">
 <img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/GW2.PNG" alt="original" width="55%">
-<img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/GW3.PNG" alt="original" width="35%">
+<img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/GW3.PNG" alt="original" width="34%">
 <img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/GW3.5.PNG" alt="original" width="37%">
 <img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/GW%204.PNG" alt="original" width="40%">
 <img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/GW4.1.PNG" alt="original" width="17%">
