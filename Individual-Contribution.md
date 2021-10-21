@@ -1,4 +1,4 @@
-##Liyin Qin
+### Liyin Qin
 Participated in the production of the initial prototype and provided design concept and ideas. Find material for the final prototype
 
 ##Yu Dou
