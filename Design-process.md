@@ -17,7 +17,7 @@ The drifting bottle function is mainly to provide users with a noisy space. When
 ![](https://github.com/zmxxb/Get7/blob/main/%E6%BC%82%E6%B5%81%E7%93%B61.PNG)
 
 <img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/plp2.PNG" alt="original" width="60%">
-<img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/plp3.PNG" alt="original" width="70%">
+<img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/plp3.PNG" alt="original" width="80%">
 
 Sleep assist platform:
 In this interface, users need to set a sleep time first, and then they can choose the type of white noise they like, such as light music, forest sound, flame sound, etc. These white noises can be switched by the user at will. To help users improve sleep quality.
