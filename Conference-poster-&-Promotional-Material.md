@@ -1,1 +1,2 @@
-poster
+# Conference poster
+# Promotional Material
