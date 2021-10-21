@@ -2,7 +2,7 @@
 Participated in the production of the initial,middle and final prototype and provided design concept and ideas. Find material for the final prototype. Liyin also participate in the record of kickstarter video and presentation. 
 
 ### Yu Dou
-Participated in the production of the initial prototype and provided design concept and ideas. Find material for the final prototype
+Participated in the all prototype design. And participated in the production of low fidelity and medium fidelity prototypes. Responsible for the production of posters. Also find material for the final prototype
 
 ### Jiahao Hou
 Participated in the production of the initial prototype and provided design concept and ideas. Find material for the final prototype.Adding Wiki documents present the outline of the process of design assets.
