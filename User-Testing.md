@@ -1,5 +1,5 @@
 
-## First user testing
+## First User Testing
 
 
 ### Background
@@ -9,6 +9,7 @@ According to the design opportunities and potential solutions in the research of
 The main finding is that out of the 4 people interviewed, 3 of them said that they seldom go to see a psychologist, because they think they are not psychologically enough to need to see a psychologist, at most they feel anxious or irritable during a certain period of time. This is consistent with the conclusion of the field survey in ConceptProposal. Furthermore, they usually release their psychological stress and anxiety mainly by confiding their troubles to friends or venting their worries through social media. If they have no one to talk to, they will listen to music or play games. In addition, according to the interviews, they are most likely to feel anxiety and depression when they are under great pressure in their studies or when they are facing employment pressure. Of course, when asked if they would go to an online clinic because of academic or employment pressure, they all said no, because they did not need psychological treatment.
 
 <img src="https://github.com/zmxxb/Get7/blob/main/User%20test/firstInterview.png" alt="original" width="60%">
+
 ***
 
 
