@@ -3,7 +3,7 @@
 
 According to the design opportunities and potential solutions in the research of Concept Proposal, the team made a prototype of the core functions led by online psychological counseling. Then the prototype was tested. The main purpose of this test was to test whether young users would accept the online psychological counseling function, and to further explore the causes and scenarios of the target users' mental problems. This time, we mainly adopted the way of interview, which is time-consuming, but more abundant results can be obtained.
 
-
+<img src="https://github.com/zmxxb/Get7/blob/main/User%20test/firstInterview.png" alt="original" width="20%">
 
 
 
