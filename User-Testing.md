@@ -17,7 +17,7 @@ The main finding is that out of the 4 people interviewed, 3 of them said that th
 
 ##  Second User Testing
 ### Background
-This time we invited 6 users, all of whom are college students. Some of them are approaching final exams, some are preparing for exams, and some are facing homework pressure. People with these characteristics were chosen because, according to the last assessment, young people were often anxious about these things. The main assessment method used this time was ThinkAloud, which encouraged participants to speak out their thoughts and feelings. The team continues to make improvements to the application based on what they say.
+This time we invited 6 users, all of whom are college students. Some of them are approaching final exams, some are preparing for exams, and some are facing homework pressure. People with these characteristics were chosen because, according to the last assessment, young people were often anxious about these things. The main assessment method used this time was ThinkAloud, which encouraged participants to speak out their thoughts and feelings when they use prototype. The team continues to make improvements to the application based on what they say.
 
 ### Result
 1.The online consultation process does not meet user expectations, it is unreasonable to enter chat from comment, and return to the doctor selection interface after making an appointment
