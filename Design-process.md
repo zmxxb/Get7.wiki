@@ -12,6 +12,7 @@ Here are first version interfaces of the application:
 <img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/dbz2.PNG" alt="original" width="46%">
 <img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/dbz3.PNG" alt="original" width="30%">
 <img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/dbz4.PNG" alt="original" width="14%">
+
 ## Mid-fidelity prototype
 
 After Low-fidelity, we decide our design idea is change to help users who have mental illness by making a mobile phone software(add more function). First of all, our mobile phone software add three more functions: White Noise, Drifting Bottle and Sleep assist platform. All functions of the application can only be used after users register and log in.
