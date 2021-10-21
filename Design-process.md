@@ -1,9 +1,9 @@
 
 ## Low-fidelity prototype
 Our initial idea was to build a simple online psychological consultation system.
-<img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/dbz1.PNG" alt="original" width="64%">
+<img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/dbz1.PNG" alt="original" width="66%">
 <img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/dbz2.PNG" alt="original" width="46%">
-<img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/dbz3.PNG" alt="original" width="28%">
+<img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/dbz3.PNG" alt="original" width="30%">
 <img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/dbz4.PNG" alt="original" width="14%">
 ## Mid-fidelity prototype
 
