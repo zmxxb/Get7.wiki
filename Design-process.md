@@ -9,7 +9,7 @@ In the online consultation platform, users first need to select the online psych
 <img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/GW2.PNG" alt="original" width="60%">
 <img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/GW3.PNG" alt="original" width="40%">
 <img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/GW3.5.PNG" alt="original" width="40%">
-<img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/GW4.PNG" alt="original" width="40%">
+<img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/GW%204.PNG" alt="original" width="40%">
 <img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/GW4.1.PNG" alt="original" width="40%">
 
 Drifting bottle:
