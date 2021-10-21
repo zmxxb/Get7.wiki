@@ -25,7 +25,8 @@ In this interface, users need to set a sleep time first, and then they can choos
 White noise:
 According to research data, white noise can stabilize people's mood and relax people's mood. So as a platform to help patients with mental diseases. We not only use white noise in sleep assistance to help patients improve their sleep quality. We also created a white noise platform to let patients use white noise in different situations, such as learning, bathing and getting up.
 ![](https://github.com/zmxxb/Get7/blob/main/%E7%99%BD%E5%99%AA%E9%9F%B31.PNG)
-![](https://github.com/zmxxb/Get7/blob/main/%E7%99%BD%E5%99%AA%E9%9F%B32.PNG)
+
+<img src="https://github.com/zmxxb/Get7/blob/main/Old%20prototype/Initial%20prototype/bzy2.PNG" alt="original" width="40%">
 
 
 ## Final Prototype:
