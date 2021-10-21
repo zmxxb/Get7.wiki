@@ -21,4 +21,4 @@ Providing young adult a platform to let them post their mood anonymously. Let au
 (4)High-fid Prototype
 
 # Limitations
-Due to we did not get the feedback from people who are diagnose as psychological illness, we decided to implementing others two features of our conceptual solutions. In the final product user can post anything they want in the drift bottle and throw it into the ocean. Or they can choose a white noise to play and enjoy it.
+Due to we did not get the feedback from people who are diagnose as psychological illness, we decided to implementing others two features of our conceptual solutions. In the final product user can post anything they want in the drift bottle and throw it into the ocean. Or they can choose a white noise to play and enjoy it. At present, due to technical problems, the drift bottle can only be thrown once, and some UI color details are not coordinated.
