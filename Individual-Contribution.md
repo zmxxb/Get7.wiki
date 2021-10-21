@@ -1,20 +1,20 @@
-Liyin Qin
+##Liyin Qin
 Participated in the production of the initial prototype and provided design concept and ideas. Find material for the final prototype
 
-Yu Dou
+##Yu Dou
 Participated in the production of the initial prototype and provided design concept and ideas. Find material for the final prototype
 
-Jiahao Hou
+##Jiahao Hou
 Participated in the production of the initial prototype and provided design concept and ideas. Find material for the final prototype
 
-ShengZe Yu
+##ShengZe Yu
 Participated in the production of the initial prototype and provided design concept and ideas. Find material for the final prototype
 
-Xiao Liang
+##Xiao Liang
 Participated in the production of the initial prototype and provided design concept and ideas. Made the final prototype.
 
-Haozhong Li
+##Haozhong Li
 Participated in the production of the initial prototype and provided design concept and ideas. Find material for the final prototype
 
-Weiyou Chen:
+##Weiyou Chen:
 Participated in the production of the initial prototype and provided design concept and ideas. Find material for the final prototype
