@@ -6,9 +6,8 @@ According to the design opportunities and potential solutions in the research of
 
 ### Result
 The main finding is that out of the 4 people interviewed, 3 of them said that they seldom go to see a psychologist, because they think they are not psychologically enough to need to see a psychologist, at most they feel anxious or irritable during a certain period of time. This is consistent with the conclusion of the field survey in ConceptProposal. Furthermore, they usually release their psychological stress and anxiety mainly by confiding their troubles to friends or venting their worries through social media. If they have no one to talk to, they will listen to music or play games. In addition, according to the interviews, they are most likely to feel anxiety and depression when they are under great pressure in their studies or when they are facing employment pressure. Of course, when asked if they would go to an online clinic because of academic or employment pressure, they all said no, because they did not need psychological treatment.
-
-<img src="https://github.com/zmxxb/Get7/blob/main/User%20test/firstInterview.png" alt="original" width="60%">
-<img src="https://github.com/zmxxb/Get7/blob/main/User%20test/firstconclusion.png" alt="original" width="60%">
+<img src="https://github.com/zmxxb/Get7/blob/main/ongoing%20document%20of%20work/User%20test/firstInterview.png" alt="original" width="60%">
+<img src="https://github.com/zmxxb/Get7/blob/main/ongoing%20document%20of%20work/User%20test/firstconclusion.png" alt="original" width="60%">
 
 ***
 
@@ -27,8 +26,8 @@ This time we invited 6 users, all of whom are college students. Some of them are
 5.The report button on the Drifting Bottle page does not meet Don Norman's seven basic design guidelines-Mapping: The icon style design is different from most users' cognitive modes, resulting in users not being able to understand the meaning of the button; and the physical placement of the button does not conform to the user Operating habits
 6.Modify the icon and its physical placement
 
-<img src="https://github.com/zmxxb/Get7/blob/main/User%20test/second01.png" alt="original" width="60%">
-<img src="https://github.com/zmxxb/Get7/blob/main/User%20test/second02.png" alt="original" width="60%">
+<img src="https://github.com/zmxxb/Get7/blob/main/ongoing%20document%20of%20work/User%20test/second01.png" alt="original" width="60%">
+<img src="https://github.com/zmxxb/Get7/blob/main/ongoing%20document%20of%20work/User%20test/second02.png" alt="original" width="60%">
 
 ## Third User Testing
 
@@ -40,5 +39,5 @@ Test result is that users satisfied with the basic functions, the use of white n
 
 <u>Based on user feedback, the team solved the user's complaint that the UI did not explain the text and color before the final presentation.</u>
 
-<img src="https://github.com/zmxxb/Get7/blob/main/User%20test/thirdresult.png" alt="original" width="60%">
-<img src="https://github.com/zmxxb/Get7/blob/main/User%20test/thirdresult2.png" alt="original" width="60%">
+<img src="https://github.com/zmxxb/Get7/blob/main/ongoing%20document%20of%20work/User%20test/thirdresult.png" alt="original" width="60%">
+<img src="https://github.com/zmxxb/Get7/blob/main/ongoing%20document%20of%20work/User%20test/thirdresult2.png" alt="original" width="60%">
