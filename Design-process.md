@@ -65,7 +65,7 @@ The ultimate goal of an interface style is to make the user feel relaxed. At fir
 <img src="https://github.com/zmxxb/Get7/blob/main/ongoing%20document%20of%20work/Old%20prototype/Initial%20prototype/Anonymous%20Bottle.png" alt="original" width="20%">
 <img src="https://github.com/zmxxb/Get7/blob/main/ongoing%20document%20of%20work/Old%20prototype/Final%20portotype/bottle.png
 " alt="original" width="66%">
-<img src="https://github.com/zmxxb/Get7/blob/main/User%20test/A:B.png
+<img src="https://github.com/zmxxb/Get7/blob/main/ongoing%20document%20of%20work/User%20test/A:B.png
 " alt="original" width="66%">
 
 
